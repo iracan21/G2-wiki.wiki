@@ -7,7 +7,7 @@
 
 
 | Identifikator | 1 |
-| -| -| -| -| -
+| -| -
 | Zahtjev | |
 | Obrazloženje | |
 | Način provjere | |

@@ -1,4 +1,5 @@
 # Softversko riješenje za Evaluation Managera
+
 2. | Općeniti opis | |
 -| -| -
 2.1 | Perspektiva proizvoda | 

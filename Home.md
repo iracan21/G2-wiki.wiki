@@ -8,3 +8,8 @@
 
 | Identifikator | 1 |
 | -| -| -| -| -
+| Zahtjev | |
+| Obrazloženje | |
+| Način provjere | |
+| Prioriteti [1-5] | |
+| Izvor/Porijeklo | |

@@ -3,7 +3,8 @@
 | 2. | Općeniti opis | |
 | -| -| -
 | 2.1 | Perspektiva proizvoda | Evaluation Manager je računalni alat koji će zamijeniti postojeći sustav za evidentiranje rezultata. U ovom softverskom rješenju bit će uključena aplikacija koju će koristiti nastavnici za unos i pregledavanje podataka. Svi podaci bit će pohranjeni na jednom mjestu kako bi nastavnici mogli dijeliti podatke. Evaluation Manager neće izravno komunicirati s drugim sustavima koji nisu dio njega, no bit će potrebno uvesti podatke o studentima iz ISVU sustava. Za korištenje Evaluation Managera neće biti potrebna posebna hardverska ili komunikacijska tehnologija jer će svi resursi biti obrađivani od strane operativnog sustava ili "runtime" okruženja. |
-| 2.2 | Funkcije proizvoda | * prijava u sustav
+* prijava u sustav
+## Funkcija proizvoda
 * dohvaćanje popisa studenata iz Studomata
 * unošenje evidencije
 * promjena modela praćenja
@@ -11,7 +12,7 @@
 * unošenje bodova
 * sortiranje studenata
 * prijedlog ocjene prema bodovima
-* upis ocjene |
+* upis ocjene 
 
 # Funkcionalni zahtjevi
 | Identifikator | 1 |

@@ -24,24 +24,24 @@
 
 | Identifikator | 3 |
 | -| -
-| Zahtjev | |
-| Obrazloženje | |
-| Način provjere | |
-| Prioriteti [1-5] | |
+| Zahtjev | Definiranje bodovne skale za ostvarivanje ocijene putem kontinuiranog praćenja |
+| Obrazloženje | Bodovni prag za svaku pojedinu ocijenu temeljem kojeg studenti ostvaruju ocijenu na kraju izvođenja kolegija te korigiranje bodovnog praga po potrebi |
+| Način provjere | Upis ocijene u sustav za testnog studenta |
+| Prioriteti [1-5] | 3 |
 | Izvor/Porijeklo | Specifikacija zahjeva (Korisnički zahtjevi) |
 
 | Identifikator | 4 |
 | -| -
-| Zahtjev | |
-| Obrazloženje | |
-| Način provjere | |
-| Prioriteti [1-5] | |
+| Zahtjev | Evidentiranje prisutstva |
+| Obrazloženje | Evidentiranje prisutstva studenata na predavanjima, seminarima i vježbama kao jednog od uvjeta prolaska putem kontinuiranog praćenja |
+| Način provjere | Provjera evidencije za testnog studenta |
+| Prioriteti [1-5] | 2 |
 | Izvor/Porijeklo | Specifikacija zahjeva (Korisnički zahtjevi) |
 
 | Identifikator | 5 |
 | -| -
-| Zahtjev | |
-| Obrazloženje | |
+| Zahtjev | Pregled bodovnog stanja i prisutstva |
+| Obrazloženje |  |
 | Način provjere | |
 | Prioriteti [1-5] | |
 | Izvor/Porijeklo | Specifikacija zahjeva (Korisnički zahtjevi) |

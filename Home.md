@@ -2,25 +2,25 @@
 
 | 2. | Općeniti opis | |
 | -| -| -
-| 2.1 | Perspektiva proizvoda | |
-| 2.2 | Funkcije proizvoda | |
+| 2.1 | Perspektiva proizvoda | Evaluation Manager je računalni alat koji će zamijeniti postojeći sustav za evidentiranje rezultata. U ovom softverskom rješenju bit će uključena aplikacija koju će koristiti nastavnici za unos i pregledavanje podataka. Svi podaci bit će pohranjeni na jednom mjestu kako bi nastavnici mogli dijeliti podatke. Evaluation Manager neće izravno komunicirati s drugim sustavima koji nisu dio njega, no bit će potrebno uvesti podatke o studentima iz ISVU sustava. Za korištenje Evaluation Managera neće biti potrebna posebna hardverska ili komunikacijska tehnologija jer će svi resursi biti obrađivani od strane operativnog sustava ili "runtime" okruženja. |
+| 2.2 | Funkcije proizvoda |  |
 
 # Funkcionalni zahtjevi
 | Identifikator | 1 |
 | -| -
-| Zahtjev | |
-| Obrazloženje | |
-| Način provjere | |
-| Prioriteti [1-5] | |
-| Izvor/Porijeklo | |
+| Zahtjev | Definiranje uvjeta za kontinuirano praćenje |
+| Obrazloženje | Softversko riješenje namjenjeno je samo za studente koji prate nastavu putem modela kontinuiranog praćenja |
+| Način provjere | Unos JMBAG-ova studenata koji prate kontinuirani model praćenja |
+| Prioriteti [1-5] | 1 |
+| Izvor/Porijeklo | Specifikacija zahjeva (Korisnički zahtjevi) |
 
 | Identifikator | 2 |
 | -| -
-| Zahtjev | |
-| Obrazloženje | |
-| Način provjere | |
-| Prioriteti [1-5] | |
-| Izvor/Porijeklo | |
+| Zahtjev | Prijava profesora u sustav |
+| Obrazloženje | Omogućavanje prijave u sustav isključivo profesora radi upisa bodova i ocijena te održavanja privatnosti podataka o studentima. |
+| Način provjere | Prijava u sustav |
+| Prioriteti [1-5] | 1 |
+| Izvor/Porijeklo | Specifikacija zahjeva (Korisnički zahtjevi) |
 
 | Identifikator | 3 |
 | -| -
@@ -28,7 +28,7 @@
 | Obrazloženje | |
 | Način provjere | |
 | Prioriteti [1-5] | |
-| Izvor/Porijeklo | |
+| Izvor/Porijeklo | Specifikacija zahjeva (Korisnički zahtjevi) |
 
 | Identifikator | 4 |
 | -| -
@@ -36,7 +36,7 @@
 | Obrazloženje | |
 | Način provjere | |
 | Prioriteti [1-5] | |
-| Izvor/Porijeklo | |
+| Izvor/Porijeklo | Specifikacija zahjeva (Korisnički zahtjevi) |
 
 | Identifikator | 5 |
 | -| -
@@ -44,7 +44,7 @@
 | Obrazloženje | |
 | Način provjere | |
 | Prioriteti [1-5] | |
-| Izvor/Porijeklo | |
+| Izvor/Porijeklo | Specifikacija zahjeva (Korisnički zahtjevi) |
 
 | Identifikator | 6 |
 | -| -
@@ -52,7 +52,7 @@
 | Obrazloženje | |
 | Način provjere | |
 | Prioriteti [1-5] | |
-| Izvor/Porijeklo | |
+| Izvor/Porijeklo | Specifikacija zahjeva (Korisnički zahtjevi) |
 
 | Identifikator | 7 |
 | -| -
@@ -60,7 +60,7 @@
 | Obrazloženje | |
 | Način provjere | |
 | Prioriteti [1-5] | |
-| Izvor/Porijeklo | |
+| Izvor/Porijeklo | Specifikacija zahjeva (Korisnički zahtjevi) |
 
 | Identifikator | 8 |
 | -| -
@@ -68,7 +68,7 @@
 | Obrazloženje | |
 | Način provjere | |
 | Prioriteti [1-5] | |
-| Izvor/Porijeklo | |
+| Izvor/Porijeklo | Specifikacija zahjeva (Korisnički zahtjevi) |
 
 | Identifikator | 9 |
 | -| -
@@ -76,7 +76,7 @@
 | Obrazloženje | |
 | Način provjere | |
 | Prioriteti [1-5] | |
-| Izvor/Porijeklo | |
+| Izvor/Porijeklo | Specifikacija zahjeva (Korisnički zahtjevi) |
 
 | Identifikator | 10 |
 | -| -
@@ -84,7 +84,7 @@
 | Obrazloženje | |
 | Način provjere | |
 | Prioriteti [1-5] | |
-| Izvor/Porijeklo | |
+| Izvor/Porijeklo | Specifikacija zahjeva (Korisnički zahtjevi) |
 
 | Identifikator | 11 |
 | -| -
@@ -92,4 +92,4 @@
 | Obrazloženje | |
 | Način provjere | |
 | Prioriteti [1-5] | |
-| Izvor/Porijeklo | |
+| Izvor/Porijeklo | Specifikacija zahjeva (Korisnički zahtjevi) |

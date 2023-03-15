@@ -66,8 +66,8 @@
 | -| -
 | Zahtjev | Upis redovnih ispitnih rokova |
 | Obrazloženje | Nastavnicima će biti omogučen odabir termina za izvođenje ispitnih rokova. Također nastavnici će moći odabrati točan datum, vrijeme te učionicu gdje će se pojedini ispit izvoditi. |
-| Način provjere | |
-| Prioriteti [1-5] | |
+| Način provjere | Upis testnog ispitnog roka za specifičan datum u određeno vrijeme koji se izvodi u određenoj učionici |
+| Prioriteti [1-5] | 2 |
 | Izvor/Porijeklo | Specifikacija zahjeva (Korisnički zahtjevi) |
 
 | Identifikator | 8 |
